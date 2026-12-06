@@ -3,6 +3,10 @@
 ## Project Overview
 Developed an interactive Sales Executive Performance Dashboard using Microsoft Excel to analyze individual sales performance, track daily sales, and monitor target achievement across multiple regions.
 
+## Dashboard Preview
+
+![Sales Executive Performance Dashboard](Sales%20DashboardIMG.png)
+
 ## Dataset Description
 The dataset contains sales performance records with the following columns:
 - Employee Code
@@ -30,10 +34,6 @@ The dataset contains sales performance records with the following columns:
 - Data Analysis
 - Data Visualization
 - Dashboard Design
-
-## Dashboard Preview
-
-![Sales Executive Performance Dashboard](Sales%20Dashboard.png)
 
 ## Project Objective
 To analyze sales executive performance, evaluate target achievement, compare regional sales trends, and identify performance gaps to support data-driven decision-making.
